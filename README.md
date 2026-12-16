@@ -1,2 +1,2 @@
-# michaelodonovan.github.io
-Personal webpage for Michael O'Donovan PhD
+# Michael O'Donovan, PhD
+Physicist, semiconductor device modeling, 2D materials
