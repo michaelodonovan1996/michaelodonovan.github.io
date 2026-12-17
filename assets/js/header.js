@@ -8,9 +8,9 @@
         <nav class="site-nav" aria-label="Main">
           <ul>
             <li><a href="index.html">About</a></li>
-            <!-- <li><a href="research.html">Research</a></li>
-            <li><a href="publications.html">Publications</a></li>-->
             <li><a href="cv.html">CV</a></li> 
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="dissemination.html">Presentations and outreach</a></li>
           </ul>
         </nav>
         <ul class="contact-links" aria-label="Contact">
