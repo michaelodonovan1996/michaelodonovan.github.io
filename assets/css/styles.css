@@ -56,6 +56,16 @@ body {
   margin-bottom: 2.6rem;
 }
 
+.headshot {
+  float: right;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  margin: 0 0 0.75rem 1.25rem;
+  border-radius: 50%;
+  border: 1px solid var(--rule);
+}
+
 .site-title {
   font-family: var(--font-body);
   font-size: 1.55rem;
@@ -73,6 +83,14 @@ body {
   font-size: 0.94rem;
 }
 
+.header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.4rem;
+}
+
 .site-nav ul {
   list-style: none;
   display: flex;
@@ -80,6 +98,33 @@ body {
   gap: 0.25rem 1.4rem;
   margin: 0;
   padding: 0;
+}
+
+.contact-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-links li { margin: 0; }
+
+.contact-links a {
+  display: inline-flex;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.contact-links a:hover,
+.contact-links a:focus-visible { color: var(--fg); }
+
+.contact-links svg {
+  display: block;
+  width: 20px;
+  height: 20px;
 }
 
 .site-nav a {

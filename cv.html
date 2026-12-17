@@ -3,165 +3,250 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CV — Your Name</title>
-  <meta name="description" content="Curriculum vitae of Your Name.">
+  <title>CV — Dr. Michael O'Donovan</title>
+  <meta name="description" content="Curriculum vitae of Dr. Michael O'Donovan.">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
   <div class="wrap">
 
-    <header class="site-header">
-      <h1 class="site-title"><a href="index.html">Your Name</a></h1>
-      <p class="site-tagline">Physicist · semiconductor device modelling · 2D materials</p>
-      <nav class="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="index.html">About</a></li>
-          <li><a href="research.html">Research</a></li>
-          <li><a href="publications.html">Publications</a></li>
-          <li><a href="cv.html" aria-current="page">CV</a></li>
-        </ul>
-      </nav>
-    </header>
+    <!-- ===== SHARED HEADER — edit assets/js/header.js ===== -->
+    <script src="assets/js/header.js"></script>
+    <!-- ===== END SHARED HEADER ===== -->
 
     <main>
 
       <h1>Curriculum vitae</h1>
-      <p class="muted">
-        Also available as <a href="assets/cv.pdf">PDF</a>. <!-- delete if no PDF yet -->
-      </p>
+      <!-- <p class="muted">
+        Also available as <a href="assets/cv.pdf">PDF</a>.
+      </p> -->
 
-      <h2>Appointments</h2>
-
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Postdoctoral Researcher</span>
-          <span class="entry-date">2024 – present</span>
-        </div>
-        <div class="entry-sub">Group Name, Department, Institution — supervisor: Prof. …</div>
-        <ul>
-          <li>One line on the project and your specific contribution.</li>
-          <li>One line on a concrete outcome (model delivered, experiment explained, code released).</li>
-        </ul>
-      </div>
+      <h2>Research &amp; education</h2>
 
       <div class="entry">
         <div class="entry-head">
-          <span class="entry-title">Doctoral Researcher</span>
-          <span class="entry-date">2019 – 2024</span>
+          <span class="entry-title">Postdoctoral researcher</span>
+          <span class="entry-date">2022 – present</span>
         </div>
-        <div class="entry-sub">Institution — supervisor: Prof. … — thesis: "Thesis title."</div>
+        <div class="entry-sub">Weierstrass Institute for Applied Analysis and Stochastics (WIAS), Berlin, DE</div>
         <ul>
-          <li>One line on the central result of the thesis.</li>
+          <li>Developing models and software for simulation of semi-conductor devices, with a focus on memtransistors. 
+            In particular, I have been developing models for ChargeTransport.jl to model devices including traps and vacancies in a drift-diffusion setting.</li>  
+          <li>Until 2025, my research focus has been on the simulation of Aluminium Gallium Nitride [(Al,Ga)N] optoelectronic
+            devices which can be used as emitters in the UV-C part of the electromagnetic spectrum. Due to
+            disorder effects, conventional approaches (e.g. one-dimensional drift-diffusion calculations) do not
+            offer an accurate description of these systems. In collaboration with partners at the Tyndall National
+            Institute and WIAS, I studied disorder-induced modifications in the valence band electronic structure
+            of quantum wells using an atomistic tight-binding model, and co-supervised a PhD student working
+            at the Tyndall National Institute.</li>
+          <li>I developed a multi-scale simulation framework which connects atomistic tight-binding calculations
+            to a hybrid band effective mass approximation. I computed and compared the electronic structure
+            between atomistic and continuum methods which served as a benchmark of the methodology. I studied
+            transport properties in a partial differential equation framework via a 3D quantum-corrected drift-diffusion
+            model.</li>
+          <li>In addition to this work, I have investigated exciton binding energies in Indium Gallium Nitride
+            [(In,Ga)N] nanowires in collaboration with partners at the Tyndall National Institute and the Paul
+            Drude Institute. I used a multi-band k·p model to calculate electron and hole states in a self-consistent
+            Hartree loop.</li>
         </ul>
       </div>
-
-      <h2>Education</h2>
 
       <div class="entry">
         <div class="entry-head">
           <span class="entry-title">PhD in Physics</span>
-          <span class="entry-date">2019 – 2024</span>
+          <span class="entry-date">Awarded 23 June 2023</span>
         </div>
-        <div class="entry-sub">Institution, City — thesis title and advisors.</div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">MSc in Physics</span>
-          <span class="entry-date">2017 – 2019</span>
-        </div>
-        <div class="entry-sub">Institution, City — specialisation, thesis title.</div>
+        <div class="entry-sub">Tyndall National Institute / University College Cork, Cork, IE</div>
+        <ul>
+          <li><strong>Thesis:</strong> "Theory of carrier transport in III-N based heterostructures" — I studied the impact
+            of alloy fluctuations on charge carrier transport in (In,Ga)N quantum wells using novel frameworks which
+            built on an atomistic tight-binding model. I investigated the impact of disorder on ballistic electron and
+            hole transport using a non-equilibrium Green's function (NEGF) framework, and on drift-diffusion
+            transport in a multi-scale framework.</li>
+        </ul>
+        <div class="entry-sub">Selection of modules undertaken:</div>
+        <ul>
+          <li>SE6006 Scientific Programming Concepts</li>
+          <li>SE6009 High Performance Computing and Parallel Programming</li>
+        </ul>
       </div>
 
       <div class="entry">
         <div class="entry-head">
           <span class="entry-title">BSc in Physics</span>
-          <span class="entry-date">2014 – 2017</span>
+          <span class="entry-date">2014 – 2018</span>
         </div>
-        <div class="entry-sub">Institution, City.</div>
-      </div>
-
-      <h2>Research experience</h2>
-
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Visiting Researcher</span>
-          <span class="entry-date">Jun – Sep 2023</span>
-        </div>
-        <div class="entry-sub">Group, Institution, City — funded by …</div>
+        <div class="entry-sub">University College Cork, Cork, IE</div>
         <ul>
-          <li>What you did and what came out of it.</li>
+          <li>Graduated with a first-class honours degree in Physics.</li>
+          <li>Awarded the title of College Scholar following my second, third and fourth year results.</li>
+          <li><strong>Final year research project:</strong> "Visualisation of Quantum Algorithms: Shor's Algorithm" —
+            my final year physics project (12 week research project) targeted investigating quantum algorithms through
+            numerical simulations. I used the C language to write programs to model quantum circuits (via matrix
+            operations) and to simulate systems which carried out prime factorization via Shor's algorithm.</li>
+        </ul>
+        <div class="entry-sub">Selection of modules undertaken:</div>
+        <ul>
+          <li>PY4109 Advanced Computational Physics</li>
+          <li>PY4118 Physics of Semiconductor Devices</li>
+          <li>PY4102 Advanced Quantum Mechanics</li>
+          <li>AM2061 Computer Modeling and Numerical Techniques</li>
         </ul>
       </div>
 
-      <h2>Teaching and supervision</h2>
+      <h2>Skills &amp; interests</h2>
 
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Teaching Assistant, Solid State Physics</span>
-          <span class="entry-date">2020 – 2023</span>
-        </div>
-        <div class="entry-sub">Institution — problem classes and lab sessions, ~40 students.</div>
-      </div>
+      <h3>Computational literacy</h3>
+      <ul>
+        <li>Used a number of frameworks to model physical systems. These include:
+          <ol type="i">
+            <li><strong>Drift-diffusion:</strong> Contributed to developing a multi-scale framework (in ddfermi), and used
+              it to study transport properties of 3D systems based on (In,Ga)N and (Al,Ga)N. Assisted in
+              implementing features in ddfermi, such as a numerical flux expression and incomplete ionization
+              model.</li>
+            <li><strong>Atomistic tight-binding:</strong> Used to calculate the electronic properties of (In,Ga)N and (Al,Ga)N
+              quantum well systems including atomistic descriptions of strain and polarization. Implemented a
+              framework to extract an energy landscape from tight-binding to interface with ddfermi.</li>
+            <li><strong>k·p theory:</strong> Investigated the electronic structure of III-N quantum wells and nanowires using
+              SPHINX. Implemented a 6-band model for bulk wurtzite crystals in Julia.</li>
+            <li><strong>VoronoiFVM.jl:</strong> Implemented coupled differential equations in Julia using VoronoiFVM.jl.</li>
+            <li><strong>Non-equilibrium Green's function formalism:</strong> Used OMEN to study ballistic charge transport
+              through (In,Ga)N/GaN quantum well systems.</li>
+          </ol>
+        </li>
+        <li>Completed various modules useful for scientific computing offered by the Irish Center for High-End
+          Computing and University College Cork. These include models on high performance computing and
+          parallel programming, scientific programming concepts, and computational physics.</li>
+        <li>Attended "Software and Data" seminars at WIAS introducing version control (git).</li>
+      </ul>
 
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Co-supervised MSc project</span>
-          <span class="entry-date">2023</span>
-        </div>
-        <div class="entry-sub">Student name — project title.</div>
-      </div>
+      <h3>Technical writing</h3>
+      <ul>
+        <li>Prepared manuscripts for publication and abstracts for national/international conferences.</li>
+        <li>Published as both first author and named author. These include 5 papers as first author.</li>
+        <li>Contributed to a published book chapter on the modeling of semiconductor materials.</li>
+        <li>Formulated applications for DFG and MATH+ projects with partners in and external to WIAS.</li>
+      </ul>
 
-      <h2>Talks and posters</h2>
+      <h3>Presentation &amp; communication skills</h3>
+      <ul>
+        <li>Presented technical talks at conferences to both international and national audiences.</li>
+        <li>Gave software tutorial at NUSOD 2026 on modeling perovskite solar cells using ChargeTransport.jl.</li>
+        <li>Invited talk at TU Berlin in seminar series Advances in III-Nitride Materials and Photonic Devices.</li>
+        <li>Prepared talks targeted at diverse audiences including theoretical physicists, mathematicians and
+          experimental physicists.</li>
+        <li>Co-supervision of a PhD student studying simulation of ultraviolet light emitting diodes.</li>
+        <li>Member of the AMaSiS 2024 organizing committee.</li>
+        <li>Acted as a session chair during the Heimbach Workshop XXXV. Introduced guest speakers and spoke
+          at social events as part of the responsibilities of chairperson of the UCC physics society during my
+          undergraduate degree.</li>
+        <li>Taken part in a number of activities for education and public engagement including helping at the
+          Cork Science Week Festival, speaking to primary school students about science, and writing an article
+          for a STEM magazine aimed at primary school students.</li>
+        <li>Six years experience in demonstrating experiments and tutorials for undergraduates.</li>
+      </ul>
 
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">"Talk title"</span>
-          <span class="entry-date">2024</span>
-        </div>
-        <div class="entry-sub">Contributed talk, Conference Name, City.</div>
-      </div>
+      <h3>Other memberships &amp; interests</h3>
+      <ul>
+        <li>Was a member of the Tyndall self-assessment team which won the Athena Swan bronze award. This
+          award aims to improve structures for gender equality within higher education and research.</li>
+        <li>Member of my local GAA (sports) club from 2003–2023 in Ireland and 2024–present in Berlin. 
+            Coached the hurling and camogie teams in 2026, and served as the officer in charge of coordinating the teams.
+          Also trained younger age groups in summer camps and weekly training sessions.</li>
+        <li>Actively learning German at an intermediate level (ca. CEFR level B2). Native fluency in English.</li>
+        <li>Outside of this, hobbies include logic puzzles, reading, hiking, and running.</li>
+      </ul>
 
-      <h2>Awards and funding</h2>
+      <h2>Publications, presentations &amp; posters</h2>
 
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Award or grant name</span>
-          <span class="entry-date">2023</span>
-        </div>
-        <div class="entry-sub">Awarding body — amount or selection rate if relevant.</div>
-      </div>
+      <h3>Publications</h3>
+      <ul class="pub-list">
+        <li class="pub">
+          <span class="pub-title">Multiscale simulations of carrier transport in multi-quantum well (Al,Ga)N-based deep-UV LEDs: alloy disorder, acceptor activation, and injection efficiency</span>,
+          Robert Finn, Michael O'Donovan, Patricio Farrell, Thomas Koprucki, Stefan Schulz,
+          <span class="pub-venue">Journal of Physics D: Applied Physics</span> 59(44), 445104 (2026).
+        </li>
+        <li class="pub">
+          <span class="pub-title">Developing a hybrid single band carrier transport model for (Al,Ga)N heterostructures</span>,
+          Michael O'Donovan, Robert Finn, Patricio Farrell, Timo Streckenbach, Julien Moatti, Stefan Schulz,
+          Thomas Koprucki, <span class="pub-venue">Journal of Computational Electronics</span> 24(4), 114 (2025).
+        </li>
+        <li class="pub">
+          <span class="pub-title">Impact of carrier-density screening on Urbach-tail energies and optical polarization in (Al,Ga)N quantum well systems</span>,
+          Robert Finn, Michael O'Donovan, Thomas Koprucki, Stefan Schulz,
+          <span class="pub-venue">Physical Review Applied</span> 24(4), 044084 (2025).
+        </li>
+        <li class="pub">
+          <span class="pub-title">Impact of random alloy fluctuations on the carrier distribution in multicolor (In,Ga)N/GaN quantum well systems</span>,
+          Michael O'Donovan, Patricio Farrell, Julien Moatti, Timo Streckenbach, Thomas Koprucki, Stefan Schulz,
+          <span class="pub-venue">Physical Review Applied</span> 21, 024052 (2024).
+        </li>
+        <li class="pub">
+          <span class="pub-title">Basics of simulations and carrier localization effects in semiconductor materials</span>,
+          Eoin P. O'Reilly, Michael O'Donovan, Stefan Schulz,
+          <span class="pub-venue">Encyclopedia of Condensed Matter Physics</span> (Second Edition) 3, 236 (2024).
+        </li>
+        <li class="pub">
+          <span class="pub-title">Theoretical study of the impact of alloy disorder on carrier transport and recombination processes in deep UV (Al,Ga)N light emitters</span>,
+          Robert Finn, Michael O'Donovan, Patricio Farrell, Julien Moatti, Timo Streckenbach, Thomas Koprucki,
+          Stefan Schulz, <span class="pub-venue">Applied Physics Letters</span> 122, 241104 (2023).
+        </li>
+        <li class="pub">
+          <span class="pub-title">Importance of satisfying thermodynamic consistency in optoelectronic device simulations for high carrier densities</span>,
+          Patricio Farrell, Julien Moatti, Michael O'Donovan, Stefan Schulz, Thomas Koprucki,
+          <span class="pub-venue">Optical and Quantum Electronics</span> 55, 978 (2023).
+        </li>
+        <li class="pub">
+          <span class="pub-title">Multiscale simulations of uni-polar hole transport in (In,Ga)N quantum well systems</span>,
+          Michael O'Donovan, Patricio Farrell, Timo Streckenbach, Thomas Koprucki, Stefan Schulz,
+          <span class="pub-venue">Optical and Quantum Electronics</span> 54(7), 405 (2022).
+        </li>
+        <li class="pub">
+          <span class="pub-title">From atomistic tight-binding theory to macroscale drift diffusion: Multiscale modeling and numerical simulation of uni-polar charge transport in (In,Ga)N devices with random fluctuations</span>,
+          Michael O'Donovan, Debapriya Chaudhuri, Timo Streckenbach, Patricio Farrell, Stefan Schulz, Thomas
+          Koprucki, <span class="pub-venue">Journal of Applied Physics</span> 130, 065702 (2021).
+        </li>
+        <li class="pub">
+          <span class="pub-title">Multiscale simulations of the electronic structure of III-nitride quantum wells with varied indium content: Connecting atomistic and continuum-based models</span>,
+          Debapriya Chaudhuri, Michael O'Donovan, Timo Streckenbach, Oliver Marquardt, Patricio Farrell, Saroj K.
+          Patra, Thomas Koprucki, Stefan Schulz, <span class="pub-venue">Journal of Applied Physics</span> 129, 073104 (2021).
+        </li>
+        <li class="pub">
+          <span class="pub-title">Multi-scale modeling of electronic, optical, and transport properties of III-N alloys and heterostructures</span>,
+          Stefan Schulz, Debapriya Chaudhuri, Michael O'Donovan, Saroj K. Patra, Timo Streckenbach, Patricio
+          Farrell, Oliver Marquardt, Thomas Koprucki, <span class="pub-venue">Proceedings of SPIE</span> 11274 (2020).
+        </li>
+        <li class="pub">
+          <span class="pub-title">Impact of Random Alloy Fluctuations on inter-well transport in InGaN/GaN multi-quantum well systems: An atomistic non-equilibrium Green's function study</span>,
+          Michael O'Donovan, Mathieu Luisier, Eoin P. O'Reilly, Stefan Schulz,
+          <span class="pub-venue">Journal of Physics: Condensed Matter</span> 33, 045302 (2020).
+        </li>
+      </ul>
 
-      <h2>Service and outreach</h2>
+      <h3>Oral presentations</h3>
+      <ul>
+        <li><strong>Multi-scale simulation of electronic and transport properties in (Al,Ga)N quantum well systems for UV-C emission</strong>, Michael O'Donovan, Robert Finn, Patricio Farrell, Julien Moatti, Stefan Schulz, Thomas Koprucki at Applied Mathematics and Simulation for Semiconductor Devices (AMaSiS), Berlin 2024.</li>
+        <li><strong>Simulation of the impact of alloy fluctuations on electronic (and transport) properties in AlGaN-based UV-LEDs</strong>, Michael O'Donovan, Robert Finn, Patricio Farrell, Julien Moatti, Stefan Schulz, Thomas Koprucki at XXXV. Heimbach Workshop, Mansfeld 2024.</li>
+        <li><strong>Tight-binding simulations of localization in alloy fluctuations in nitride based LEDs</strong>, Michael O'Donovan, Robert Finn, Patricio Farrell, Julien Moatti, Stefan Schulz, Thomas Koprucki at Seminar zu Physik der Gruppe III-Nitrid-Halbleiter und nanophotonischer Bauelemente und Advanced III-Nitride Materials and Photonic Devices (IIIN-MPD), Technische Universität Berlin, 2023 [invited].</li>
+        <li><strong>Atomistic study of Urbach tail energies in (Al,Ga)N quantum well systems</strong>, Michael O'Donovan, Robert Finn, Thomas Koprucki, Stefan Schulz at Numerical Simulation of Optoelectronic Devices, Turin 2023.</li>
+        <li><strong>Modeling random alloy fluctuations in carrier transport simulations of III-N based light emitting diodes – Connecting atomistic tight-binding to drift-diffusion</strong>, Michael O'Donovan, Patricio Farrell, Julien Moatti, Timo Streckenbach, Robert Finn, Stefan Schulz, Thomas Koprucki at Annual Meeting Photonic Devices, Berlin 2023.</li>
+        <li><strong>Impact of alloy disorder on carrier transport and recombination in (Al,Ga)N-based UV-C emitters</strong>, Robert Finn, Michael O'Donovan, Patricio Farrell, Timo Streckenbach, Thomas Koprucki, Stefan Schulz at International Workshop on UV materials and Devices, Metz 2023.</li>
+        <li><strong>Uni-polar transport in (In,Ga)N quantum well systems: Connecting atomistic electronic structure theory with macroscale drift-diffusion</strong>, Michael O'Donovan, Patricio Farrell, Timo Streckenbach, Thomas Koprucki, Stefan Schulz at UK Nitride Consortium, (online) 2022.</li>
+        <li><strong>Uni-polar transport in InGaN quantum well systems: From alloy fluctuations to quantum corrected drift-diffusion calculations</strong>, Michael O'Donovan, Patricio Farrell, Timo Streckenbach, Debapriya Chaudhuri, Thomas Koprucki, Stefan Schulz at Semiconductor and Integrated Opto-Electronics Conference, Cardiff (online) 2021.</li>
+        <li><strong>Impact of random alloy fluctuations on inter-well transport in InGaN/GaN multi-quantum well systems</strong>, Michael O'Donovan, Mathieu Luisier, Eoin P. O'Reilly, Stefan Schulz at UK Nitride Consortium, (online) 2021.</li>
+        <li><strong>Atomistic analysis of transport properties of InGaN/GaN multi-quantum wells</strong>, Michael O'Donovan, Mathieu Luisier, Eoin P. O'Reilly, Stefan Schulz at Numerical Simulation of Optoelectronic Devices, Ottawa 2019.</li>
+      </ul>
 
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Referee, Journal Name</span>
-          <span class="entry-date">2022 – present</span>
-        </div>
-      </div>
-
-      <h2>Technical skills</h2>
-
-      <div class="entry">
-        <div class="entry-head"><span class="entry-title">Modelling and numerics</span></div>
-        <div class="entry-sub">
-          Drift-diffusion solvers, tight-binding models, finite-difference / finite-element
-          discretisation, Bayesian optimisation.
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-head"><span class="entry-title">Software</span></div>
-        <div class="entry-sub">
-          Python (NumPy, SciPy, scikit-learn), Julia, Git, LaTeX.
-        </div>
-      </div>
+      <h3>Posters</h3>
+      <ul>
+        <li><strong>Impact of alloy fluctuations on uni-polar charge transport in (In,Ga)N quantum wells: Connecting atomistic electronic structure theory with macroscale drift-diffusion</strong>, Michael O'Donovan, Patricio Farrell, Timo Streckenbach, Thomas Koprucki, Stefan Schulz at Simon Collaboration on Localization of Waves: Workshop on Semiconductors, Perovskites and 2D materials, Paris 2021.</li>
+        <li><strong>Unipolar transport in InGaN quantum well systems – Connecting alloy fluctuations to a quantum corrected drift-diffusion model</strong>, Michael O'Donovan, Patricio Farrell, Timo Streckenbach, Debapriya Chaudhuri, Thomas Koprucki, Stefan Schulz at Photonics Ireland, Dublin (online) 2021.</li>
+      </ul>
 
     </main>
 
     <footer class="site-footer">
-      <p>© 2025 Your Name · last updated <time datetime="2025-01-01">1 January 2025</time></p>
+      <p>© 2026 Michael O'Donovan · last updated <time datetime="2026-12-17">17 December 2026</time></p>
     </footer>
 
   </div>

@@ -4,69 +4,52 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Michael O'Donovan PhD</title>
-  <meta name="description" content="Academic website of Your Name: charge transport in thin-film semiconductors and 2D materials.">
+  <meta name="description" content="Academic website of Michael O'Donovan.">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
   <div class="wrap">
 
-    <!-- ===== SHARED HEADER — identical on all pages ===== -->
-    <header class="site-header">
-      <h1 class="site-title"><a href="index.html">Michael O'Donovan PhD</a></h1>
-      <p class="site-tagline">Physicist · semiconductor device modelling · 2D materials</p>
-      <nav class="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="index.html" aria-current="page">About</a></li>
-          <!-- <li><a href="research.html">Research</a></li>
-          <li><a href="publications.html">Publications</a></li>
-          <li><a href="cv.html">CV</a></li> -->
-        </ul>
-      </nav>
-    </header>
+    <!-- ===== SHARED HEADER — edit assets/js/header.js ===== -->
+    <script src="assets/js/header.js"></script>
     <!-- ===== END SHARED HEADER ===== -->
 
     <main>
 
       <p class="lead">
-        This page is a work-in-progress.
-        <!-- I am a physicist working on charge transport in thin-film semiconductors. My work
-        combines drift-diffusion modelling of photovoltaic devices — traps, mobile ions and
-        Fermi–Dirac statistics — with electronic-structure calculations for layered materials. -->
+        Michael O'Donovan is a physicist working on the numerical simulation of semiconductor materials and devices.
+        He is a postdoctoral researcher at the Weierstrass Institute (WIAS) Berlin in the research group
+        <i>Numerical Mathematics and Scientific Computing</i>. His current research focuses on the modelling of
+        memristive devices and perovskite solar cells, with an emphasis on model and software development.
       </p>
 
       <p>
-        <!-- Replace this with a short account of your trajectory: where you trained, what
-        question has held your attention, and what you are working on now. -->
+        He completed his PhD in 2023 at the Tyndall National Institute, Cork, where he studied
+        <i>Charge transport in III-nitride-based heterostructures</i>.
+        Following this, he moved to WIAS to study deep-UV emitters as part of the UVSimTec consortium.
+        Since 2025 his research has expanded to perovskite solar cells and memristive devices, with a
+        closer focus on model development.
       </p>
 
-      <h2>Research interests</h2>
+      <h2>Expertise</h2>
       <ul>
-        <li><strong>Device modeling.</strong> Modeling charges in semi-conductor devices.</li>
-        <li><strong>Continuum modeling.</strong> Drift-diffusion simulation of charge transport.</li>
-        <li><strong>Atomistic modeling.</strong> Tight-binding simulation of electronic structures.</li>
-        <li><strong>Multi-scale modeling.</strong> Finding a bridge between continuum and atomistic approaches.</li>
-        <li><strong>2D materials.</strong> Tight-binding descriptions of monolayer and bilayer
-          MoS<sub>2</sub>: stacking registry, vacancies and grain boundaries.</li>
-        <li><strong>Inverse problems.</strong> Bayesian optimisation and parameter inference
-          from current–voltage and transient measurements.</li>
+        <li><strong>Continuum transport.</strong> Continuum drift-diffusion models of charge transport
+          including disorder effects, traps, and ionic transport.</li>
+        <li><strong>Atomistic simulation</strong> Tight-binding simulation of electronic structure of alloys including disorder.</li>
+        <!-- <li><strong>Traps, vacancies, and hysteresis.</strong> Experience modelling vacancies and traps in a
+          drift-diffusion setting — the mechanisms behind resistive switching in memristors and the
+          current–voltage hysteresis observed in perovskites.</li> -->
+        <li><strong>Multi-scale modelling.</strong> Linking atomistic calculations to
+          continuum device models to include material-specific physics in device-scale simulations.</li>
+        <!-- <li><strong>Parameter extraction.</strong> Addressing the inverse problem of finding suitable parameters for device simulation.</li> -->
+        <li><strong>Software development.</strong> Developer of
+          <a href="https://github.com/WIAS-PDELib/ChargeTransport.jl">ChargeTransport.jl</a>, building
+          open-source numerical tools that support model development and reuse.</li>
       </ul>
-
-      <h2>Currently</h2>
-      <p>
-        Postdoctoral researcher, RG3: Numerical mathematics and Scientific Computing (FG3: Numerische Mathematik und Wissenschaftliches Rechnen), WIAS Berlin.
-      </p>
-
-      <h2>Contact</h2>
-      <ul class="plain">
-        <li>Email — <a href="mailto:odonovan@wias-berlin.de">odonovan@wias-berlin.de</a></li>
-        <li>ORCID — <a href="https://orcid.org/0000-0003-1660-8013">0000-0003-1660-8013</a></li>
-        <li>GitHub — <a href="https://github.com/michaelodonovan1996/">@michaelodonovan1996</a></li>
-      </ul>
-
     </main>
 
     <footer class="site-footer">
-      <p>© 2026 Michael O'Donovan · last updated <time datetime="2026-12-16">16 December 2026</time></p>
+      <p>© 2026 Michael O'Donovan · last updated <time datetime="2026-12-17">17 December 2026</time></p>
     </footer>
 
   </div>
