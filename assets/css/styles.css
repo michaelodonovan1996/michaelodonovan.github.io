@@ -228,27 +228,13 @@ figcaption {
 /* ---------- publications ---------- */
 
 .pub-list {
-  list-style: none;
+  list-style: disc;
   margin: 0;
-  padding: 0;
-  counter-reset: pub;
+  padding-left: 1.5rem;
 }
 
 .pub {
-  position: relative;
-  padding-left: 2rem;
   margin: 0 0 1.4rem;
-  counter-increment: pub;
-}
-
-.pub::before {
-  content: counter(pub) ".";
-  position: absolute;
-  left: 0;
-  top: 0;
-  color: var(--muted);
-  font-size: 0.9rem;
-  font-variant-numeric: tabular-nums;
 }
 
 .pub-title { font-weight: 600; }
